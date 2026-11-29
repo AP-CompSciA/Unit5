@@ -4,7 +4,105 @@ The current unit topics are listed below in the **Unit Topics** section followed
 
 ### Unit Topics
 
+- **Data Collections:** Understanding how collections of data are organized and the ethical considerations surrounding data collection.
+- **Arrays:** Creating arrays, accessing elements, and understanding indexes and array length.
+- **Array Traversals:** Using loops to access and process every element in an array.
+- **Array Algorithms:** Implementing algorithms to search, modify, and analyze array contents.
+- **Text Files:** Reading data from text files and processing information stored outside a program.
+- **Wrapper Classes:** Using `Integer` and `Double` to work with primitive values as objects.
+- **ArrayLists:** Creating and manipulating dynamically sized collections using methods such as `add`, `get`, `set`, `remove`, and `size`.
+- **ArrayList Traversals:** Using loops to iterate through and process ArrayList elements.
+- **ArrayList Algorithms:** Implementing common algorithms to search, modify, and analyze ArrayLists.
+- **Two-Dimensional Arrays:** Creating, accessing, and understanding arrays organized into rows and columns.
+- **Nested Loop Traversals:** Using nested loops to process elements in two-dimensional arrays.
+- **Two-Dimensional Array Algorithms:** Implementing algorithms to search, modify, and process data in 2D arrays.
+- **Searching Algorithms:** Understanding and implementing linear and binary search.
+- **Sorting Algorithms:** Understanding and implementing common sorting algorithms.
+
 ### Previous Topics Covered
+
+1. **If Statements**
+2. **If-Else Statements**
+3. **If-Else-If Statements**
+4. **Boolean Expressions**
+   - Evaluating expressions that produce `true` or `false`.
+5. **Boolean Operators (`&&`, `||`, `!`)**
+   - Combining and negating Boolean expressions using AND, OR, and NOT.
+6. **Nested If Statements**
+7. **Boolean Algebra**
+   - Simplifying and manipulating logical expressions.
+8. **De Morgan's Laws**
+   - Rewriting Boolean expressions by negating and swapping AND/OR operators.
+9. **Control Flow**
+   - Tracing the order in which statements execute as a program makes decisions.
+10. **Short-Circuit Evaluation**
+    - Understanding how Java skips evaluating the second operand of `&&` or `||` when the result is already determined.
+11. **While Loops**
+12. **For Loops**
+13. **Loop Tracing**
+    - Determining how many times a loop executes and how variable values change during iteration.
+14. **Nested Loops**
+15. **Recursion**
+    - Understanding how methods call themselves to solve problems.
+16. **Base Cases and Recursive Cases**
+    - Identifying when recursion stops and how each recursive call moves toward that stopping point.
+* D-A-T-A
+  * Data is stored as 0s and 1s
+  * Bytes are interpreted differently depending on the type
+    * file types with different extensions
+    * what does the byte 0100 0001 mean?
+      * "A", 65, ...
+  * Programs 
+    1. start with some data
+    2. manipulate the data
+    3. output the results
+  * Input, processing, output
+* data types - int, double
+  * public static void main string args
+  * JVM - runs/executes the code
+  * Compiler - compiles the code, class files, java bytecode
+  * What is a variable
+* Arithmetic operators
+  * + - * / % () ++ --
+  * order of operations
+  * int vs double with operators
+  * inputs and outputs with operators
+    * common pattern (parameters, arguments, return values)
+  * casting, limits, exception
+* What is a class
+  * Grouping data together
+  * Define new custom data type
+  * instance variables store the data
+  * constructor creates the variable
+    * called instance/object
+  * constructor parameters
+  * instantiate the object with new
+  * pass in arguments
+* Class details
+  * creating custom data types
+  * use arithmetic operators in constructors
+  * define instantiation, parameters, arguments
+  * difference between class and object
+* Private, public, this, information hiding
+* Memory and variable scope
+  * stack/heap primitive, reference, instance variables
+  * exceptions
+    * NullPointerException - null instance variable
+* Strings
+  * length
+  * what is a method
+  * charAt - argument, return
+* More string methods 
+  * substring, indexOf, equals, compareTo, charAt, toUpperCase, toLowerCase
+  * StringIndexOutOfBoundsException
+* Custom class methods
+  * public vs private
+  * pre/post conditions
+* Custom class methods
+  * static
+  * NullPointerException
+* Math/Integer libs
+  * methods
 
 ### Do Not Include Topics
 
@@ -47,6 +145,8 @@ Requirements:
   - Conceptual questions
   - Tracing variable values
 - Start with straightforward practice and gradually increase the difficulty.
+- Make 2 problems AP Style Free Response Questions.
+- Make 2 problems AP Style Multiple Choice Questions.
 - Require students to combine previously learned concepts in later questions.
 - Make each generated problem set different. Do not reuse the same sequence or wording of questions.
 - Do not include solutions, completed code, or answer keys.
